@@ -133,6 +133,24 @@ def _get_static_hardware_info() -> dict[str, Any]:
     }
 
 
+def _get_gemini_api_key() -> str:
+    """Read GEMINI_API_KEY from .env, environment variables, or Streamlit Secrets."""
+    load_dotenv(PROJECT_ROOT / ".env")
+    api_key = os.getenv("GEMINI_API_KEY", "").strip()
+    if api_key:
+        return api_key
+
+    try:
+        import streamlit as st  # noqa: WPS433
+
+        secret_val = st.secrets.get("GEMINI_API_KEY", "")
+        if secret_val:
+            return str(secret_val).strip()
+    except Exception:
+        pass
+    return ""
+
+
 def get_hardware_info() -> dict[str, Any]:
     """Return static hardware capabilities alongside live RAM and commit memory readings."""
     total_ram_gb, avail_ram_gb, avail_commit_gb = _get_windows_ram_gb()
@@ -153,8 +171,7 @@ def check_model_compatibility(model_name: str) -> dict[str, Any]:
     pkgs = hw["packages"]
 
     if spec["backend"] == "gemini":
-        load_dotenv(PROJECT_ROOT / ".env")
-        has_api_key = bool(os.getenv("GEMINI_API_KEY", "").strip())
+        has_api_key = bool(_get_gemini_api_key())
         if not pkgs["google_genai"]:
             return {
                 "compatible": False,
@@ -165,7 +182,7 @@ def check_model_compatibility(model_name: str) -> dict[str, Any]:
         if not has_api_key:
             return {
                 "compatible": False,
-                "reason": "GEMINI_API_KEY is missing in .env or environment variables.",
+                "reason": "GEMINI_API_KEY is missing in .env, environment variables, or Streamlit Secrets.",
                 "memory_requirement": spec["memory_note"],
                 "hardware": hw,
             }
@@ -268,8 +285,7 @@ def load_model(model_name: str, force_reload: bool = False) -> dict[str, Any]:
     if backend == "gemini":
         from google import genai  # noqa: WPS433
 
-        load_dotenv(PROJECT_ROOT / ".env")
-        api_key = os.getenv("GEMINI_API_KEY", "").strip()
+        api_key = _get_gemini_api_key()
         client = genai.Client(api_key=api_key)
         bundle = {
             "model_name": model_name,
