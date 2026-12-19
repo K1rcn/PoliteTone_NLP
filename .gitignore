@@ -1,0 +1,29 @@
+# Environment variables & secrets (NEVER commit real API keys)
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Local downloaded Hugging Face model caches & large weights
+models/hf_cache/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.model
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter & IDE artifacts
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

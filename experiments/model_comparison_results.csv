@@ -1,0 +1,7 @@
+﻿language,model_name,original_text,rewritten_text,politeness,meaning_preservation,fluency,overall_score
+English,Gemini 3.5 Flash-Lite,You don't know anything about this topic.,It appears you may not be fully familiar with this topic.,1.0,0.2363,1.0,0.7327
+Urdu,Gemini 3.5 Flash-Lite,تمہیں اس موضوع کے بارے میں کچھ نہیں پتا۔,غالباً اس موضوع پر آپ کو مزید معلومات کی ضرورت ہے۔,0.725,0.1573,1.0,0.5951
+Roman Urdu,Gemini 3.5 Flash-Lite,Tumhein is topic ke baare mein kuch nahi pata.,Aap ko is topic ke baray mein mazeed maloomat hasil karne ki zaroorat hai.,0.725,0.2493,1.0,0.6273
+English,FLAN-T5-base,You don't know anything about this topic.,You don't know anything about this topic.,0.1,1.0,1.0,0.64
+Urdu,FLAN-T5-base,تمہیں اس موضوع کے بارے میں کچھ نہیں پتا۔,I'm not a snob.,0.1,0.0,0.3071,0.1168
+Roman Urdu,FLAN-T5-base,Tumhein is topic ke baare mein kuch nahi pata.,Tumhein is topic ke baare mein kuch nahi pata.,0.1,1.0,1.0,0.64

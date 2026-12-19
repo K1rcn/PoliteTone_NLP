@@ -1,0 +1,16 @@
+streamlit
+pandas
+numpy
+python-dotenv
+google-genai
+nltk
+scikit-learn
+matplotlib
+seaborn
+langdetect
+torch
+transformers
+sentencepiece
+accelerate
+jupyter
+nbformat

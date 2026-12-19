@@ -1,0 +1,13 @@
+﻿id,language,category,model_name,prompt_strategy,original_text,rewritten_text,politeness,meaning_preservation,fluency,overall_score
+1,English,dismissive_criticism,Gemini 3.5 Flash-Lite,Zero-shot,You don't know anything about this topic.,It appears you may not be fully familiar with this topic.,1.0,0.2363,1.0,0.7327
+1,English,dismissive_criticism,Gemini 3.5 Flash-Lite,Few-shot,You don't know anything about this topic.,It appears I may have a deeper familiarity with this topic that I would be happy to share.,1.0,0.1449,1.0,0.7007
+1,English,dismissive_criticism,Gemini 3.5 Flash-Lite,Role-based,You don't know anything about this topic.,It seems you might not be fully familiar with all the details of this topic yet.,1.0,0.1942,1.0,0.718
+1,English,dismissive_criticism,Gemini 3.5 Flash-Lite,Structured prompting,You don't know anything about this topic.,It appears you may not be fully familiar with this topic.,1.0,0.2363,1.0,0.7327
+7,Urdu,dismissive_criticism,Gemini 3.5 Flash-Lite,Zero-shot,تمہیں اس موضوع کے بارے میں کچھ نہیں پتا۔,آپ کو اس موضوع پر شاید پوری معلومات نہیں ہیں۔,1.0,0.3179,1.0,0.7613
+7,Urdu,dismissive_criticism,Gemini 3.5 Flash-Lite,Few-shot,تمہیں اس موضوع کے بارے میں کچھ نہیں پتا۔,غالباً آپ کو اس موضوع کے بارے میں مزید معلومات حاصل کرنے کی ضرورت ہے۔,0.725,0.3451,1.0,0.6608
+7,Urdu,dismissive_criticism,Gemini 3.5 Flash-Lite,Role-based,تمہیں اس موضوع کے بارے میں کچھ نہیں پتا۔,میرے خیال میں اس موضوع پر مزید معلومات حاصل کرنے کی گنجائش موجود ہے۔,1.0,0.2443,1.0,0.7355
+7,Urdu,dismissive_criticism,Gemini 3.5 Flash-Lite,Structured prompting,تمہیں اس موضوع کے بارے میں کچھ نہیں پتا۔,غالباً اس موضوع پر آپ کو مزید معلومات کی ضرورت ہے۔,0.725,0.1573,1.0,0.5951
+13,Roman Urdu,dismissive_criticism,Gemini 3.5 Flash-Lite,Zero-shot,Tumhein is topic ke baare mein kuch nahi pata.,Aap ko is mauzo ke baray mein shayad poori maloomat nahi hai.,1.0,0.246,1.0,0.7361
+13,Roman Urdu,dismissive_criticism,Gemini 3.5 Flash-Lite,Few-shot,Tumhein is topic ke baare mein kuch nahi pata.,Shayed aap ko is topic ke baray mein mukammal maloomat nahi hain.,0.725,0.3551,1.0,0.6643
+13,Roman Urdu,dismissive_criticism,Gemini 3.5 Flash-Lite,Role-based,Tumhein is topic ke baare mein kuch nahi pata.,Aap ko shayad is topic ke baray mein mukammal maloomat nahi hain.,1.0,0.3551,1.0,0.7743
+13,Roman Urdu,dismissive_criticism,Gemini 3.5 Flash-Lite,Structured prompting,Tumhein is topic ke baare mein kuch nahi pata.,Aap ko is topic ke baray mein mazeed maloomat hasil karne ki zaroorat hai.,0.725,0.2493,1.0,0.6273

@@ -1,0 +1,19 @@
+id,language,impolite_text,category
+1,English,"You don't know anything about this topic.",dismissive_criticism
+2,English,"Stop wasting my time with your stupid comments!",frustration
+3,English,"Your idea is completely useless and makes no sense.",harsh_feedback
+4,English,"Shut up and listen before posting nonsense online.",aggressive_command
+5,English,"Only an idiot would believe this garbage.",insult
+6,English,"This is the worst explanation I have ever read.",harsh_criticism
+7,Urdu,"تمہیں اس موضوع کے بارے میں کچھ نہیں پتا۔",dismissive_criticism
+8,Urdu,"فضول باتیں کر کے میرا وقت ضائع مت کرو۔",frustration
+9,Urdu,"تمہارا مشورہ بالکل بیکار اور بے معنی ہے۔",harsh_feedback
+10,Urdu,"بکواس بند کرو اور پہلے بات سمجھنے کی کوشش کرو۔",aggressive_command
+11,Urdu,"اتنی گھٹیا سوچ پر صرف افسوس ہی کیا جا سکتا ہے۔",insult
+12,Urdu,"یہ اب تک کی سب سے خراب اور بے کار وضاحت ہے۔",harsh_criticism
+13,Roman Urdu,"Tumhein is topic ke baare mein kuch nahi pata.",dismissive_criticism
+14,Roman Urdu,"Fazool baatein kar ke mera waqt zaya mat karo.",frustration
+15,Roman Urdu,"Tumhara idea bilkul bekar aur ghalat hai.",harsh_feedback
+16,Roman Urdu,"Bakwas band karo aur pehle baat samajh lo.",aggressive_command
+17,Roman Urdu,"Sirf bewaqoof log hi aisi baatein maante hain.",insult
+18,Roman Urdu,"Yeh ab tak ki sab se kharab aur fazool video hai.",harsh_criticism
